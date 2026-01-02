@@ -1,0 +1,10 @@
+pandas
+scikit-learn
+spacy
+torch
+transformers
+tqdm
+matplotlib
+seaborn
+accelerate
+joblib
